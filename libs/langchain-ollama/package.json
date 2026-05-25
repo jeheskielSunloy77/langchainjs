@@ -33,7 +33,7 @@
   "license": "MIT",
   "dependencies": {
     "ollama": "^0.5.17",
-    "uuid": "^10.0.0"
+    "uuid": "^14.0.0"
   },
   "peerDependencies": {
     "@langchain/core": ">=0.3.58 <0.4.0"
